@@ -30,6 +30,7 @@ solution_count = 0
 
 
 # checks if a given number is valid at a given position
+
 def is_valid(mat,x, pos):
     row, col = pos
     # kollar rad
@@ -48,7 +49,6 @@ def is_valid(mat,x, pos):
             if mat[i][j] == x:
                 return False
     return True
-
 
 # finds the next empty cell in order
 def nextEmpty(m):
